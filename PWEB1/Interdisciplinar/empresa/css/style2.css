@@ -1,0 +1,414 @@
+:root {
+  --border-color: #0a3d62;
+  --color1: #ACDBDA;
+  --color2: #B8E6E5;
+  --color3: #C4F1F0;
+  --color4: #479fab;
+  --color5: #64a5b0;
+  --focus-color: #18ba88;
+  --text-primary: #1b5966;
+  --text-secondary: #2c3e50;
+  --white: #ffffff;
+  --shadow-light: rgba(0, 0, 0, 0.1);
+  --shadow-medium: rgba(0, 0, 0, 0.15);
+  --shadow-dark: rgba(0, 0, 0, 0.25);
+  --font-primary: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font-primary);
+}
+
+body {
+  background: linear-gradient(135deg, var(--color1) 0%, var(--color2) 50%, var(--color3) 100%);
+  color: var(--text-primary);
+  min-height: 100vh;
+  line-height: 1.6;
+  padding-top: 90px;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Background decorativo */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23dots)"/></svg>');
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Cabeçalho */
+.cabecalho {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: linear-gradient(135deg, var(--color4), var(--color5));
+  box-shadow: 0 4px 20px var(--shadow-dark);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  z-index: 10000;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.cabecalho:hover {
+  background: linear-gradient(135deg, var(--focus-color), var(--color4));
+  transform: translateY(-2px);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  cursor: default;
+  user-select: none;
+}
+
+.logo img {
+  width: 55px;
+  height: 55px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px var(--shadow-medium);
+  transition: all 0.3s ease;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.logo img:hover {
+  transform: scale(1.1) rotate(5deg);
+  box-shadow: 0 6px 25px var(--shadow-dark);
+}
+
+.logo h1 {
+  font-size: 30px;
+  font-weight: 800;
+  color: var(--white);
+  letter-spacing: 1.5px;
+  text-shadow: 2px 2px 8px var(--shadow-dark);
+  transition: all 0.3s ease;
+}
+
+.logo h1:hover {
+  color: var(--color3);
+  transform: scale(1.05);
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+.navbar ul li a {
+  color: var(--white);
+  font-weight: 600;
+  font-size: 18px;
+  text-decoration: none;
+  position: relative;
+  padding: 8px 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(5px);
+}
+
+.navbar ul li a i {
+  font-size: 20px;
+  color: var(--color3);
+  transition: all 0.3s ease;
+}
+
+.navbar ul li a:hover,
+.navbar ul li a:focus {
+  color: var(--text-primary);
+  background: var(--white);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px var(--shadow-medium);
+}
+
+.navbar ul li a:hover i,
+.navbar ul li a:focus i {
+  color: var(--focus-color);
+  transform: scale(1.2);
+}
+
+/* Container principal dos resultados */
+.resultado-container {
+  max-width: 1000px;
+  margin: 40px auto 60px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 25px;
+  padding: 40px 50px;
+  box-shadow: 0 20px 60px var(--shadow-dark);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  position: relative;
+  z-index: 2;
+  animation: slideInUp 0.8s ease forwards;
+}
+
+.resultado-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 6px;
+  background: linear-gradient(90deg, var(--focus-color), var(--color4), var(--color5));
+  border-radius: 25px 25px 0 0;
+}
+
+/* Cards de resultado */
+.resultado {
+  margin-bottom: 40px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(172, 219, 218, 0.1), rgba(196, 241, 240, 0.1));
+  padding: 35px 40px;
+  box-shadow: 0 10px 30px var(--shadow-light);
+  border: 1px solid rgba(24, 186, 136, 0.2);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.resultado::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 5px;
+  height: 100%;
+  background: linear-gradient(180deg, var(--focus-color), var(--color4));
+  transition: width 0.3s ease;
+}
+
+.resultado:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px var(--shadow-medium);
+  background: linear-gradient(135deg, rgba(172, 219, 218, 0.15), rgba(196, 241, 240, 0.15));
+}
+
+.resultado:hover::before {
+  width: 100%;
+  opacity: 0.1;
+}
+
+/* Títulos das faixas */
+.titulo-faixa {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: var(--text-primary);
+  text-align: center;
+  position: relative;
+  text-shadow: 1px 1px 3px var(--shadow-light);
+}
+
+.titulo-faixa::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--focus-color), var(--color4));
+  border-radius: 2px;
+}
+
+/* Imagens de classificação */
+.imagem-classificacao {
+  width: 180px;
+  height: 180px;
+  display: block;
+  margin: 0 auto 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px var(--shadow-medium);
+  transition: all 0.4s ease;
+  object-fit: cover;
+  border: 3px solid rgba(255, 255, 255, 0.5);
+}
+
+.imagem-classificacao:hover {
+  transform: scale(1.05) rotate(2deg);
+  box-shadow: 0 15px 40px var(--shadow-dark);
+}
+
+/* Texto de indicação */
+.texto-indicacao {
+  background: linear-gradient(135deg, rgba(24, 186, 136, 0.1), rgba(100, 165, 176, 0.1));
+  padding: 25px 30px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+  border-left: 5px solid var(--focus-color);
+  position: relative;
+}
+
+.texto-indicacao::before {
+  content: '💡';
+  position: absolute;
+  top: -10px;
+  left: 20px;
+  background: var(--white);
+  padding: 5px 10px;
+  border-radius: 50%;
+  font-size: 20px;
+  box-shadow: 0 4px 15px var(--shadow-light);
+}
+
+.texto-indicacao p {
+  font-size: 18px;
+  text-align: center;
+  margin: 0;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+/* Cards de receitas e cuidados */
+.receita, .cuidados {
+  background: var(--white);
+  padding: 30px 35px;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px var(--shadow-light);
+  border: 1px solid rgba(24, 186, 136, 0.1);
+  color: var(--text-secondary);
+  transition: all 0.3s ease;
+  margin-bottom: 25px;
+  position: relative;
+  overflow: hidden;
+}
+
+.receita::before, .cuidados::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--focus-color), var(--color4), var(--color5));
+}
+
+.receita:hover, .cuidados:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px var(--shadow-medium);
+  background: linear-gradient(135deg, var(--white), rgba(196, 241, 240, 0.05));
+}
+
+/* Títulos das receitas e cuidados */
+.receita h3, .cuidados h3 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.receita h3::before {
+  content: '🍽️';
+  font-size: 28px;
+}
+
+.cuidados h3::before {
+  content: '⚠️';
+  font-size: 28px;
+}
+
+/* Subtítulos das receitas */
+.receita h4 {
+  margin-top: 20px;
+  margin-bottom: 12px;
+  color: var(--color4);
+  font-size: 18px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.receita h4::before {
+  content: '▶';
+  color: var(--focus-color);
+  font-size: 14px;
+}
+
+/* Listas */
+.receita ul, .receita ol {
+  margin-left: 25px;
+  margin-bottom: 15px;
+  color: var(--text-secondary);
+}
+
+.receita li {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 8px;
+  position: relative;
+  padding-left: 10px;
+}
+
+.receita ul li::before {
+  content: '✓';
+  position: absolute;
+  left: -15px;
+  color: var(--focus-color);
+  font-weight: bold;
+}
+
+.receita ol li {
+  font-weight: 500;
+}
+
+/* Parágrafos dos cuidados */
+.cuidados p {
+  font-size: 17px;
+  line-height: 1.7;
+  margin: 0;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+/* Animações */
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.resultado {
+  animation: fadeInUp 0.6s ease forwards;
+  opacity: 0;
+}
+
+.resultado:nth-child(1) { animation-delay: 0.1s; }
+.resultado:nth-child(2) { animation-delay: 0.2s; }
+.resultado:nth-child(3) { animation-delay: 0.3s; }
+.resultado:nth-child(4) { animation-delay: 0.4s; }
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Resultado IMC - Weight Healthy</title>
+  <link rel="stylesheet" href="css/style2.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <script src="js/resultado.js"></script>
+</head>
+<body>
+
+<!-- Cabeçalho & Navbar -->
+<header class="cabecalho">
+    <div class="logo">
+      <img src="img/WhatsApp_Image_2025-06-01_at_23.44.26__1_-removebg-preview.png" alt="Logo Weight Healthy">
+      <h1>Weight Healthy</h1>
+    </div>
+  <nav class="navbar">
+    <ul>
+      <li><a href="index.html"><i class="fa-solid fa-house"></i>Início</a></li>
+      <li><a href="index.html#sobrenos"><i class="fa-solid fa-users-rectangle"></i>Sobre Nós</a></li>
+      <li><a href="index.html#duvidas"><i class="fa-solid fa-question"></i>Dúvidas</a></li>
+      <li><a href="index.html#calcular"><i class="fa-solid fa-calculator"></i>Calcular IMC</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="resultado-container" class="resultado-container">
+  <!-- Divs das faixas IMC  -->
+
+  <div id="abaixo" class="resultado faixa" style="display:none;">
+    <h2 class="titulo-faixa">Abaixo do Peso</h2>
+    <div style="width: 180px; height: 180px; background: linear-gradient(135deg, #3b82f6, #60a5fa); border-radius: 20px; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem; margin: 0 auto 25px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); border: 3px solid rgba(255, 255, 255, 0.5);"><i class="fa-solid fa-weight-scale"></i></div>
+    <div class="texto-indicacao">
+      <p>Você está abaixo do peso. É importante buscar uma alimentação equilibrada para ganhar massa saudável.</p>
+    </div>
+    <div class="receita">
+      <h3>Receita: Panqueca proteica de banana e calda de Whey</h3>
+      <h4>Ingredientes</h4>
+      <ul>
+        <li>1 ovo</li>
+        <li>1 banana bem madura amassada</li>
+        <li>1 colher de sopa de farinha de aveia em flocos finos</li>
+        <li>1 colher de sopa de Whey Protein</li>
+      </ul>
+      <h4>Ingredientes da calda</h4>
+      <ul>
+        <li>2 colheres de sopa de Whey Protein</li>
+        <li>Água a gosto</li>
+      </ul>
+      <h4>Modo de preparo</h4>
+      <ol>
+        <li>Reúna todos os ingredientes da panqueca.</li>
+        <li>Misture o ovo, a banana amassada, a farinha de aveia e o Whey em uma tigela.</li>
+        <li>Coloque a mistura em uma frigideira untada com óleo de coco.</li>
+        <li>Quando um lado estiver dourado, vire para dourar o outro lado.</li>
+        <li>Para a calda, misture o Whey com água até dar ponto cremoso.</li>
+        <li>Coloque a calda sobre a panqueca e sirva com frutas de sua preferência.</li>
+      </ol>
+    </div>
+    <div class="cuidados">
+      <h3>Cuidados</h3>
+      <p>Consulte um nutricionista para adequar sua dieta e evite dietas radicais.</p>
+    </div>
+  </div>
+
+  <div id="normal" class="resultado faixa" style="display:none;">
+    <h2 class="titulo-faixa">Peso Normal</h2>
+    <div style="width: 180px; height: 180px; background: linear-gradient(135deg, #10b981, #34d399); border-radius: 20px; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem; margin: 0 auto 25px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); border: 3px solid rgba(255, 255, 255, 0.5);"><i class="fa-solid fa-heart-pulse"></i></div>
+    <div class="texto-indicacao">
+      <p>Parabéns! Você está com peso saudável. Mantenha hábitos alimentares equilibrados e pratique exercícios regularmente.</p>
+    </div>
+    <div class="receita">
+      <h3>Receita: Omelete Proteico com Espinafre</h3>
+      <h4>Ingredientes</h4>
+      <ul>
+        <li>3 ovos</li>
+        <li>1/2 xícara de espinafre picado</li>
+        <li>1 colher de sopa de queijo ralado</li>
+        <li>Sal e pimenta a gosto</li>
+      </ul>
+      <h4>Modo de preparo</h4>
+      <ol>
+        <li>Bata os ovos e tempere com sal e pimenta.</li>
+        <li>Adicione o espinafre picado e o queijo ralado.</li>
+        <li>Coloque em uma frigideira antiaderente e cozinhe até firmar.</li>
+        <li>Sirva quente.</li>
+      </ol>
+    </div>
+    <div class="cuidados">
+      <h3>Cuidados</h3>
+      <p>Mantenha o acompanhamento regular do peso e hábitos saudáveis para evitar oscilações.</p>
+    </div>
+  </div>
+
+  <div id="sobrepeso" class="resultado faixa" style="display:none;">
+    <h2 class="titulo-faixa">Sobrepeso</h2>
+    <div style="width: 180px; height: 180px; background: linear-gradient(135deg, #f59e0b, #fbbf24); border-radius: 20px; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem; margin: 0 auto 25px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); border: 3px solid rgba(255, 255, 255, 0.5);"><i class="fa-solid fa-triangle-exclamation"></i></div>
+    <div class="texto-indicacao">
+      <p>Você está com sobrepeso. É importante controlar a alimentação e aumentar a atividade física.</p>
+    </div>
+    <div class="receita">
+      <h3>Receita: Salada Proteica</h3>
+      <h4>Ingredientes</h4>
+      <ul>
+        <li>1/4 do maço de alface</li>
+        <li>1/2 cenoura</li>
+        <li>2 colheres de sopa de milho em lata (30 gramas)</li>
+        <li>1 tomate</li>
+        <li>1/2 pepino japonês</li>
+        <li>120 gramas de frango desfiado e temperado</li>
+      </ul>
+      <h4>Ingredientes do molho</h4>
+      <ul>
+        <li>4 colheres de sopa de iogurte natural (70 gramas)</li>
+        <li>Suco de 1/2 limão</li>
+        <li>1/2 colher de chá de ervas finas</li>
+        <li>1 colher de chá de azeite de oliva</li>
+        <li>Sal a gosto</li>
+      </ul>
+      <h4>Modo de preparo</h4>
+      <ol>
+        <li>Higienize e corte os ingredientes conforme indicado.</li>
+        <li>Em uma tigela, misture os ingredientes e o frango desfiado.</li>
+        <li>Prepare o molho misturando iogurte, limão, azeite e ervas.</li>
+        <li>Adicione o molho à salada e misture delicadamente.</li>
+        <li>Sirva imediatamente para manter a crocância.</li>
+      </ol>
+    </div>
+    <div class="cuidados">
+      <h3>Cuidados</h3>
+      <p>Procure acompanhamento médico para controlar peso e evitar complicações.</p>
+    </div>
+  </div>
+
+  <div id="obesidade" class="resultado faixa" style="display:none;">
+    <h2 class="titulo-faixa">Obesidade</h2>
+    <div style="width: 180px; height: 180px; background: linear-gradient(135deg, #ef4444, #f87171); border-radius: 20px; display: flex; align-items: center; justify-content: center; color: white; font-size: 3rem; margin: 0 auto 25px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); border: 3px solid rgba(255, 255, 255, 0.5);"><i class="fa-solid fa-exclamation-triangle"></i></div>
+    <div class="texto-indicacao">
+      <p>Você está na faixa de obesidade. É fundamental acompanhamento multidisciplinar para melhorar a saúde.</p>
+    </div>
+    <div class="receita">
+      <h3>Receita: Sorvete de Maracujá Proteico</h3>
+      <h4>Ingredientes</h4>
+      <ul>
+        <li>1 banana madura picada e congelada</li>
+        <li>1 maracujá grande</li>
+        <li>4 colheres de sopa de whey sabor coco</li>
+        <li>340 gramas de iogurte natural</li>
+      </ul>
+      <h4>Ingredientes para a calda</h4>
+      <ul>
+        <li>100 gramas de polpa de maracujá</li>
+        <li>1 colher de sopa de xilitol ou açúcar</li>
+      </ul>
+      <h4>Modo de preparo</h4>
+      <ol>
+        <li>Em um liquidificador, bata banana congelada, polpa de maracujá, whey e 3/4 do iogurte até virar creme.</li>
+        <li>Leve ao freezer por no mínimo 2h até congelar.</li>
+        <li>Para a calda, cozinhe a polpa de maracujá com xilitol até reduzir.</li>
+        <li>Retire o sorvete do freezer, processe com o restante do iogurte até ficar cremoso.</li>
+        <li>Sirva com a calda por cima.</li>
+      </ol>
+    </div>
+    <div class="cuidados">
+      <h3>Cuidados</h3>
+      <p>Busque acompanhamento especializado e siga as orientações médicas rigorosamente.</p>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>

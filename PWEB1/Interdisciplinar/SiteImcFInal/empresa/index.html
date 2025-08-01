@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weight Healthy</title>
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Font Awesome para ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <script src="js/funcoes.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Cabeçalho e Navbar -->
+  <header class="cabecalho">
+    <div class="logo">
+      <img src="img/WhatsApp_Image_2025-06-01_at_23.44.26__1_-removebg-preview.png" alt="Logo Weight Healthy">
+      <h1>Weight Healthy</h1>
+    </div>
+    <nav class="navbar">
+      <ul>
+        <li><a href="#inicio"><i class="fa-solid fa-house"></i>Início</a></li>
+        <li><a href="#sobrenos"><i class="fa-solid fa-users-rectangle"></i>Sobre Nós</a></li>
+        <li><a href="#duvidas"><i class="fa-solid fa-question"></i>Dúvidas</a></li>
+        <li><a href="#calcular"><i class="fa-solid fa-calculator"></i>Calcular IMC</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Seção Início -->
+  <section class="inicio" id="inicio">
+    <div class="content">
+      <h3>Vença a Obesidade</h3>
+      <span>Saúde & Alimentação Saudável</span>
+      <p>Sua alimentação saudável e melhoria na qualidade de vida começam aqui!</p>
+    </div>
+  </section>
+
+  <!-- Seção Sobre Nós -->
+  <section class="sobrenos" id="sobrenos">
+    <div class="sobrenos-header">
+      <h2 class="section-title">Conheça Nossa História</h2>
+      <p class="section-subtitle">Transformando vidas através da saúde e bem-estar</p>
+    </div>
+    
+    <div class="sobrenos-container">
+      <div class="video-section">
+        <div class="video-box">
+          <video src="img/015cef293703e1e3071a76512a1049f7.mp4" autoplay muted loop playsinline></video>
+          <div class="video-overlay">
+          </div>
+        </div>
+        <div class="video-description">
+          <h3><i class="fa-solid fa-heart-pulse"></i> Nossa Missão</h3>
+          <p>Promover saúde e qualidade de vida através de ferramentas inteligentes e informação acessível.</p>
+        </div>
+      </div>
+
+      <div class="card-section">
+        <div class="card">
+          <div class="card-inner">
+            <div class="card-front">
+              <div class="card-icon">
+                <i class="fa-solid fa-users"></i>
+              </div>
+              <div class="sobre-nos">
+                <h2>Sobre Nós</h2>
+                <p class="card-hint">Passe o mouse para saber mais</p>
+              </div>
+            </div>
+            <div class="card-back">
+              <div class="card-content">
+                <h3><i class="fa-solid fa-leaf"></i> Weight Healthy</h3>
+                <p>
+                  A Weight Healthy nasceu com a missão de promover saúde e qualidade de vida.
+                  Nosso site oferece cálculo de IMC e uma seção de dúvidas frequentes sobre bem-estar, alimentação e hábitos saudáveis.
+                </p>
+                <div class="card-stats">
+                  <div class="stat">
+                    <i class="fa-solid fa-calculator"></i>
+                    <span>Cálculo IMC</span>
+                  </div>
+                  <div class="stat">
+                    <i class="fa-solid fa-question-circle"></i>
+                    <span>Dúvidas FAQ</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Elementos decorativos -->
+    <div class="decorative-elements">
+      <div class="floating-icon icon-1"><i class="fa-solid fa-apple-whole"></i></div>
+      <div class="floating-icon icon-2"><i class="fa-solid fa-dumbbell"></i></div>
+      <div class="floating-icon icon-3"><i class="fa-solid fa-heart"></i></div>
+    </div>
+  </section>
+
+  <!-- Seção Nossos Valores -->
+  <section class="nossos-valores" id="nossos-valores">
+    <div class="valores-header">
+      <h2 class="section-title">Nossos Valores</h2>
+      <p class="section-subtitle">Os pilares que guiam nossa missão</p>
+    </div>
+    
+    <div class="cards-sobre">
+      <div class="card">
+        <i class="fa-solid fa-apple-whole"></i>
+        <h3>Alimentação Saudável</h3>
+        <p>Incentivamos uma alimentação prática e equilibrada para transformar sua saúde com leveza.</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-person-running"></i>
+        <h3>Atividade Física</h3>
+        <p>Ajudamos você a tornar o movimento parte natural da sua rotina, respeitando o seu limite.</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-heart"></i>
+        <h3>Bem-estar</h3>
+        <p>Acreditamos que cuidar da mente e do corpo é essencial, e estamos com você nessa jornada.</p>
+      </div>
+    </div>
+  </section>
+  
+  
+
+<!-- Seção Dúvidas Frequentes -->
+<section class="duvidas" id="duvidas">
+  <div class="box-duvidas">
+    <h2>Dúvidas Frequentes</h2>
+    <p class="duvidas-subtitle">Encontre respostas para as perguntas mais comuns sobre saúde e bem-estar</p>
+
+    <div class="faq-container">
+      
+      <!-- FAQ Item 1 -->
+      <div class="faq-item">
+        <input type="checkbox" id="faq1" class="faq-toggle">
+        <label for="faq1" class="faq-question">
+          <div class="faq-icon">
+            <i class="fa-solid fa-scale-balanced"></i>
+          </div>
+          <h3>O que causa o ganho de peso?</h3>
+          <div class="faq-arrow">
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+        </label>
+        <div class="faq-answer">
+          <div class="faq-content">
+            <p>O ganho de peso pode ser causado por diversos fatores:</p>
+            <ul>
+              <li><strong>Excesso de calorias:</strong> Consumir mais energia do que se gasta</li>
+              <li><strong>Sedentarismo:</strong> Falta de atividade física regular</li>
+              <li><strong>Fatores hormonais:</strong> Desequilíbrios que afetam o metabolismo</li>
+              <li><strong>Fatores emocionais:</strong> Estresse, ansiedade e compulsão alimentar</li>
+              <li><strong>Genética:</strong> Predisposição familiar</li>
+              <li><strong>Medicamentos:</strong> Alguns remédios podem causar ganho de peso</li>
+            </ul>
+            <div class="faq-tip">
+              <i class="fa-solid fa-lightbulb"></i>
+              <p><strong>Dica:</strong> Manter um diário alimentar pode ajudar a identificar padrões e causas do ganho de peso.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Item 2 -->
+      <div class="faq-item">
+        <input type="checkbox" id="faq2" class="faq-toggle">
+        <label for="faq2" class="faq-question">
+          <div class="faq-icon">
+            <i class="fa-solid fa-heart-pulse"></i>
+          </div>
+          <h3>Quais os benefícios de perder peso?</h3>
+          <div class="faq-arrow">
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+        </label>
+        <div class="faq-answer">
+          <div class="faq-content">
+            <p>Perder peso de forma saudável traz inúmeros benefícios:</p>
+            <ul>
+              <li><strong>Melhora da saúde cardiovascular:</strong> Redução da pressão arterial e colesterol</li>
+              <li><strong>Mais energia:</strong> Maior disposição para atividades diárias</li>
+              <li><strong>Autoestima elevada:</strong> Maior confiança e bem-estar psicológico</li>
+              <li><strong>Redução de riscos:</strong> Menor chance de desenvolver doenças crônicas</li>
+              <li><strong>Melhor qualidade do sono:</strong> Redução da apneia e ronco</li>
+              <li><strong>Maior mobilidade:</strong> Menos dores articulares e maior flexibilidade</li>
+            </ul>
+            <div class="faq-tip">
+              <i class="fa-solid fa-lightbulb"></i>
+              <p><strong>Dica:</strong> A perda de peso gradual (0,5 a 1kg por semana) é mais sustentável e saudável.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Item 3 -->
+      <div class="faq-item">
+        <input type="checkbox" id="faq3" class="faq-toggle">
+        <label for="faq3" class="faq-question">
+          <div class="faq-icon">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+          </div>
+          <h3>Quais os riscos do sobrepeso?</h3>
+          <div class="faq-arrow">
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+        </label>
+        <div class="faq-answer">
+          <div class="faq-content">
+            <p>O sobrepeso pode levar a várias complicações de saúde:</p>
+            <ul>
+              <li><strong>Diabetes tipo 2:</strong> Resistência à insulina e altos níveis de açúcar</li>
+              <li><strong>Hipertensão:</strong> Pressão arterial elevada</li>
+              <li><strong>Problemas cardíacos:</strong> Maior risco de infarto e AVC</li>
+              <li><strong>Dores articulares:</strong> Sobrecarga nas articulações, especialmente joelhos</li>
+              <li><strong>Esteatose hepática:</strong> Acúmulo de gordura no fígado</li>
+              <li><strong>Apneia do sono:</strong> Dificuldades respiratórias durante o sono</li>
+            </ul>
+            <div class="faq-tip">
+              <i class="fa-solid fa-lightbulb"></i>
+              <p><strong>Dica:</strong> Consulte sempre um profissional de saúde para avaliação e orientação personalizada.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Item 4 -->
+      <div class="faq-item">
+        <input type="checkbox" id="faq4" class="faq-toggle">
+        <label for="faq4" class="faq-question">
+          <div class="faq-icon">
+            <i class="fa-solid fa-utensils"></i>
+          </div>
+          <h3>Como manter uma alimentação saudável?</h3>
+          <div class="faq-arrow">
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+        </label>
+        <div class="faq-answer">
+          <div class="faq-content">
+            <p>Dicas essenciais para uma alimentação equilibrada:</p>
+            <ul>
+              <li><strong>Variedade:</strong> Inclua diferentes grupos alimentares em suas refeições</li>
+              <li><strong>Frutas e vegetais:</strong> Consuma pelo menos 5 porções por dia</li>
+              <li><strong>Hidratação:</strong> Beba pelo menos 2 litros de água diariamente</li>
+              <li><strong>Proteínas magras:</strong> Prefira carnes brancas, peixes e leguminosas</li>
+              <li><strong>Carboidratos integrais:</strong> Escolha versões integrais de pães e massas</li>
+              <li><strong>Moderação:</strong> Evite excessos de açúcar, sal e gorduras saturadas</li>
+            </ul>
+            <div class="faq-tip">
+              <i class="fa-solid fa-lightbulb"></i>
+              <p><strong>Dica:</strong> Planeje suas refeições com antecedência para evitar escolhas impulsivas.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Item 5 -->
+      <div class="faq-item">
+        <input type="checkbox" id="faq5" class="faq-toggle">
+        <label for="faq5" class="faq-question">
+          <div class="faq-icon">
+            <i class="fa-solid fa-dumbbell"></i>
+          </div>
+          <h3>Qual a importância do exercício físico?</h3>
+          <div class="faq-arrow">
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+        </label>
+        <div class="faq-answer">
+          <div class="faq-content">
+            <p>O exercício físico é fundamental para a saúde:</p>
+            <ul>
+              <li><strong>Queima de calorias:</strong> Ajuda no controle e perda de peso</li>
+              <li><strong>Fortalecimento muscular:</strong> Melhora a força e resistência</li>
+              <li><strong>Saúde cardiovascular:</strong> Fortalece o coração e melhora a circulação</li>
+              <li><strong>Bem-estar mental:</strong> Libera endorfinas, reduzindo estresse e ansiedade</li>
+              <li><strong>Densidade óssea:</strong> Previne osteoporose e fraturas</li>
+              <li><strong>Flexibilidade:</strong> Mantém a mobilidade e previne lesões</li>
+            </ul>
+            <div class="faq-tip">
+              <i class="fa-solid fa-lightbulb"></i>
+              <p><strong>Dica:</strong> Comece gradualmente com 150 minutos de atividade moderada por semana.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Item 6 -->
+      <div class="faq-item">
+        <input type="checkbox" id="faq6" class="faq-toggle">
+        <label for="faq6" class="faq-question">
+          <div class="faq-icon">
+            <i class="fa-solid fa-calculator"></i>
+          </div>
+          <h3>Como interpretar o resultado do IMC?</h3>
+          <div class="faq-arrow">
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+        </label>
+        <div class="faq-answer">
+          <div class="faq-content">
+            <p>Entenda as faixas do Índice de Massa Corporal:</p>
+            <div class="imc-table">
+              <div class="imc-row">
+                <span class="imc-range">Abaixo de 18,5</span>
+                <span class="imc-status baixo-peso">Baixo peso</span>
+              </div>
+              <div class="imc-row">
+                <span class="imc-range">18,5 - 24,9</span>
+                <span class="imc-status peso-normal">Peso normal</span>
+              </div>
+              <div class="imc-row">
+                <span class="imc-range">25,0 - 29,9</span>
+                <span class="imc-status sobrepeso">Sobrepeso</span>
+              </div>
+              <div class="imc-row">
+                <span class="imc-range">30,0 - 34,9</span>
+                <span class="imc-status obesidade-1">Obesidade Grau I</span>
+              </div>
+              <div class="imc-row">
+                <span class="imc-range">35,0 - 39,9</span>
+                <span class="imc-status obesidade-2">Obesidade Grau II</span>
+              </div>
+              <div class="imc-row">
+                <span class="imc-range">Acima de 40</span>
+                <span class="imc-status obesidade-3">Obesidade Grau III</span>
+              </div>
+            </div>
+            <div class="faq-tip">
+              <i class="fa-solid fa-lightbulb"></i>
+              <p><strong>Dica:</strong> O IMC é uma ferramenta de triagem. Para avaliação completa, consulte um profissional.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+ <!-- Seção Calcular -->
+<section class="calcular" id="calcular">
+  <div class="calcular-container">
+    
+    <!-- Cabeçalho da seção -->
+    <div class="calcular-header">
+      <h2>Calcular IMC</h2>
+      <p class="calcular-subtitle">Descubra seu Índice de Massa Corporal e entenda melhor sua saúde</p>
+    </div>
+
+    <!-- Container principal -->
+    <div class="calcular-content">
+      
+      <!-- Card principal da calculadora -->
+      <div class="imc-calculator-card">
+        <div class="calculator-icon">
+          <i class="fa-solid fa-calculator"></i>
+        </div>
+        
+        <h3>Calculadora de IMC</h3>
+        <p class="calculator-description">Insira seus dados abaixo para calcular seu Índice de Massa Corporal</p>
+        
+        <form action="resultado.html" method="GET" class="imc-form">
+          <div class="form-row">
+            <div class="input-group">
+              <input type="number" id="peso" name="peso" required>
+              <label for="peso">Peso (kg)</label>
+              <div class="input-icon">
+              </div>
+            </div>
+            
+            <div class="input-group">
+              <input type="number" id="altura" name="altura" step="0.01" required>
+              <label for="altura">Altura (m)</label>
+              <div class="input-icon">
+              </div>
+            </div>
+          </div>
+          
+          <button type="submit" class="calculate-btn">
+            <i class="fa-solid fa-calculator"></i>
+            <span>Calcular IMC</span>
+            <div class="btn-shine"></div>
+          </button>
+        </form>
+      </div>
+
+      <!-- Cards informativos laterais -->
+      <div class="info-cards">
+        
+        <!-- Card: O que é IMC -->
+        <div class="info-card">
+          <div class="info-icon">
+            <i class="fa-solid fa-info-circle"></i>
+          </div>
+          <h4>O que é IMC?</h4>
+          <p>O Índice de Massa Corporal é uma medida que relaciona peso e altura para avaliar se você está no peso ideal.</p>
+        </div>
+
+        <!-- Card: Como interpretar -->
+        <div class="info-card">
+          <div class="info-icon">
+            <i class="fa-solid fa-chart-line"></i>
+          </div>
+          <h4>Como interpretar?</h4>
+          <p>Valores entre 18,5 e 24,9 indicam peso normal. Consulte um profissional para orientação personalizada.</p>
+        </div>
+
+        <!-- Card: Dica importante -->
+        <div class="info-card">
+          <div class="info-icon">
+            <i class="fa-solid fa-lightbulb"></i>
+          </div>
+          <h4>Dica Importante</h4>
+          <p>O IMC é uma ferramenta de triagem. Para avaliação completa, procure orientação médica especializada.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Seção de faixas do IMC -->
+    <div class="imc-ranges">
+      <h3>Faixas do IMC</h3>
+      <div class="ranges-grid">
+        
+        <div class="range-item baixo-peso">
+          <div class="range-value">< 18,5</div>
+          <div class="range-label">Baixo Peso</div>
+        </div>
+        
+        <div class="range-item peso-normal">
+          <div class="range-value">18,5 - 24,9</div>
+          <div class="range-label">Peso Normal</div>
+        </div>
+        
+        <div class="range-item sobrepeso">
+          <div class="range-value">25,0 - 29,9</div>
+          <div class="range-label">Sobrepeso</div>
+        </div>
+        
+        <div class="range-item obesidade-1">
+          <div class="range-value">30,0 - 34,9</div>
+          <div class="range-label">Obesidade I</div>
+        </div>
+        
+        <div class="range-item obesidade-2">
+          <div class="range-value">35,0 - 39,9</div>
+          <div class="range-label">Obesidade II</div>
+        </div>
+        
+        <div class="range-item obesidade-3">
+          <div class="range-value">≥ 40</div>
+          <div class="range-label">Obesidade III</div>
+        </div>
+        
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="footer-container">
+    <div class="footer-section">
+      <h3>Sobre Nós</h3>
+      <p>Na <strong>Weight Healthy</strong>, promovemos saúde, bem-estar e qualidade de vida com ferramentas inteligentes e informação acessível.</p>
+    </div>
+
+    <div class="footer-section">
+      <h3>Links Rápidos</h3>
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobrenos">Sobre Nós</a></li>
+        <li><a href="#duvidas">Dúvidas</a></li>
+        <li><a href="#calcular">Calcular IMC</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>Contato</h3>
+      <ul>
+        <li><i class="fa-solid fa-envelope"></i> weighthealthy@gmail.com</li>
+        <li><i class="fa-solid fa-phone"></i> (11) 1234-5678</li>
+        <li><i class="fa-solid fa-location-dot"></i> São Paulo, Brasil</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 <strong>Weight Healthy</strong>. Todos os direitos reservados.</p>
+  </div>
+</footer>
+</body>
+</html>

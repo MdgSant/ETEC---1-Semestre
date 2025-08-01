@@ -1,0 +1,16 @@
+Switch: If que trata dados igualitarios
+char(Variavel de caracter representado por %c)
+
+uso do switch
+switch(variavel){ //Faz a comparação pedida e caso o valor seja verdadeiro, mostra tudo que vem a seguir
+case ('definição')
+}
+default(Else do switch)
+Break(para a função assim que for considerada verdadeira)
+
+Exercicio 1 de Switch: Insira uma letra e exiba uma das mensagens:
+- Vogal Maiuscula
+- Vogal Minuscula
+- Consoante Maiuscula
+- Consoante Minuscula
+
